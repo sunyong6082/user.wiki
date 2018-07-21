@@ -148,3 +148,128 @@ No language indicated, so no syntax highlighting.
 s = "There is no highlighting for this."
 But let's throw in a <b>tag</b>.
 ```
+## Inline Diff 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#inline-diff](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#inline-diff)
+
+With inline diffs tags you can display {+ additions +} or [- deletions -].  
+The wrapping tags can be either curly braces or square brackets: [+ additions +] or {- deletions -}. 
+Examples:
+```
+- {+ additions +}
+- [+ additions +]
+- {- deletions -}
+- [- deletions -]
+```
+However the wrapping tags cannot be mixed as such:
+```
+- {+ additions +]
+- [+ additions +}
+- {- deletions -]
+- [- deletions -}
+```
+## Emoji 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#emoji](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#emoji)
+```
+Sometimes you want to :monkey: around a bit and add some :star2: to your :speech_balloon:. Well we have a gift for you:
+
+:zap: You can use emoji anywhere GFM is supported. :v:
+
+You can use it to point out a :bug: or warn about :speak_no_evil: patches. And if someone improves your really :snail: code, send them some :birthday:. People will :heart: you for that.
+
+If you are new to this, don't be :fearful:. You can easily join the emoji :family:. All you need to do is to look up one of the supported codes.
+
+Consult the [Emoji Cheat Sheet](https://www.emojicopy.com) for a list of all supported emoji codes. :thumbsup:
+```
+Sometimes you want to :monkey: around a bit and add some :star2: to your :speech_balloon:. Well we have a gift for you:
+:zap: You can use emoji anywhere GFM is supported. :v:
+You can use it to point out a :bug: or warn about :speak_no_evil: patches. And if someone improves your really :snail: code, send them some :birthday:. People will :heart: you for that.
+If you are new to this, don't be :fearful:. You can easily join the emoji :family:. All you need to do is to look up one of the supported codes.
+Consult the Emoji Cheat Sheet for a list of all supported emoji codes. :thumbsup:
+
+## Special GitLab References 
+GFM recognizes special references.
+You can easily reference e.g. an issue, a commit, a team member or even the whole team within a project.
+GFM will turn that reference into a link so you can navigate between them easily.
+GFM will recognize the following:
+| input | references |
+|-------|------------|
+| @user_name | specific user |
+| @group_name | specific group |
+| @all | entire team |
+| #12345 | issue |
+| !123 | merge request |
+| $123 | snippet |
+| &123 | epic |
+| ~123 | label by ID |
+| ~bug | one-word label by name |
+| ~"feature request" | multi-word label by name |
+| %123 | project milestone by ID |
+| %v1.23 | one-word milestone by name |
+| %"release candidate" | multi-word milestone by name |
+| 9ba12248 | specific commit |
+| 9ba12248...b19a04f5 | commit range comparison |
+| [README](doc/README) | repository file references |
+| [README](doc/README#L13) | repository file line references |
+GFM also recognizes certain cross-project references:
+| input | references |
+|-------|------------|
+| namespace/project#123 | issue |
+| namespace/project!123 | merge request |
+| namespace/project%123 | project milestone |
+| namespace/project$123 | snippet |
+| namespace/project@9ba12248 | specific commit |
+| group1/subgroup&123 | epic |
+| namespace/project@9ba12248...b19a04f5 | commit range comparison |
+| namespace/project~"Some label" | issues with given label |
+## It also has a shorthand version to reference other projects from the same namespace:
+| input | references |
+| project#123 | issue |
+| project!123 | merge request |
+| project%123 | project milestone |
+| project$123 | snippet |
+| project@9ba12248 | specific commit |
+| project@9ba12248...b19a04f5 | commit range comparison |
+| project~"Some label" | issues with given label |
+## Task Lists 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#task-lists](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#task-lists)
+
+You can add task lists to issues, merge requests and comments. To create a task list, add a specially-formatted Markdown list, like so:
+```
+- [x] Completed task
+- [ ] Incomplete task
+    - [ ] Sub-task 1
+    - [x] Sub-task 2
+    - [ ] Sub-task 3
+```
+- [x] Completed task
+- [ ] Incomplete task
+    - [ ] Sub-task 1
+    - [x] Sub-task 2
+    - [ ] Sub-task 3
+
+Tasks formatted as ordered lists are supported as well:
+```
+1. [x] Completed task
+1. [ ] Incomplete task
+    1. [ ] Sub-task 1
+    1. [x] Sub-task 2
+```
+1. [x] Completed task
+1. [ ] Incomplete task
+    1. [ ] Sub-task 1
+    1. [x] Sub-task 2
+
+Task lists can only be created in descriptions, not in titles. Task item state can be managed by editing the description's Markdown or by toggling the rendered check boxes.
+## Videos 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
+
+Image tags with a video extension are automatically converted to a video player.
+The valid video extensions are .mp4, .m4v, .mov, .webm, and .ogv.
+```
+Here's a sample video:
+
+![Sample Video](img/markdown_video.mp4)
+```
+Here's a sample video:
+
+![Sample Video](img/markdown_video.mp4)
