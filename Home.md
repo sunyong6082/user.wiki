@@ -329,3 +329,7 @@ Become:
 `RGBA(0,255,0,0.7)`  
 `HSL(540,70%,50%)`  
 `HSLA(540,70%,50%,0.7)`
+### Supported formats: 
+`HEX: `#RGB[A]` or `#RRGGBB[AA]``
+`RGB: `RGB[A](R, G, B[, A])`` 
+`HSL: `HSL[A](H, S, L[, A])`` 
