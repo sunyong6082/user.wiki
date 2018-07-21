@@ -211,6 +211,7 @@ GFM will recognize the following:
 | 9ba12248...b19a04f5 | commit range comparison |
 | [README](doc/README) | repository file references |
 | [README](doc/README#L13) | repository file line references |
+
 GFM also recognizes certain cross-project references: 
 
 | input | references |
