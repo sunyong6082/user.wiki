@@ -412,3 +412,133 @@ Would generate the following link IDs:
 6. This header has 3.5 in it (and parentheses)
 
 Note that the Emoji processing happens before the header IDs are generated, so the Emoji is converted to an image which then gets removed from the ID.
+
+## Emphasis 
+Examples:
+```
+Emphasis, aka italics, with *asterisks* or _underscores_.
+
+Strong emphasis, aka bold, with **asterisks** or __underscores__.
+
+Combined emphasis with **asterisks and _underscores_**.
+
+Strikethrough uses two tildes. ~~Scratch this.~~
+```
+Become:
+
+Emphasis, aka italics, with *asterisks* or _underscores_.
+
+Strong emphasis, aka bold, with **asterisks** or __underscores__.
+
+Combined emphasis with **asterisks and _underscores_**.
+
+Strikethrough uses two tildes. ~~Scratch this.~~
+## Lists 
+Examples:
+```
+1. First ordered list item
+2. Another item
+   * Unordered sub-list.
+1. Actual numbers don't matter, just that it's a number
+   1. Ordered sub-list
+4. And another item.
+
+* Unordered list can use asterisks
+- Or minuses
++ Or pluses
+```
+Become:
+1. First ordered list item
+2. Another item
+   * Unordered sub-list.
+1. Actual numbers don't matter, just that it's a number
+   1. Ordered sub-list
+4. And another item.
+
+* Unordered list can use asterisks
+- Or minuses
++ Or pluses
+
+If a list item contains multiple paragraphs, each subsequent paragraph should be indented to the same level as the start of the list item text (Redcarpet: paragraph should be indented with four spaces.)
+
+Example:
+```
+1. First ordered list item
+
+   Second paragraph of first item.
+
+2. Another item
+```
+Becomes:
+
+1. First ordered list item
+
+   Second paragraph of first item.
+
+2. Another item
+
+If the paragraph of the first item is not indented with the proper number of spaces, the paragraph will appear outside the list, instead of properly indented under the list item.
+
+Example:
+```
+1. First ordered list item
+
+  Paragraph of first item.
+
+2. Another item
+```
+Becomes:
+
+1. First ordered list item
+
+  Paragraph of first item.
+
+2. Another item
+## Links 
+There are two ways to create links, inline-style and reference-style.
+```
+[I'm an inline-style link](https://www.google.com)
+
+[I'm a reference-style link][Arbitrary case-insensitive reference text]
+
+[I'm a relative reference to a repository file](LICENSE)
+
+[I am an absolute reference within the repository](/doc/user/markdown.md)
+
+[I link to the Milestones page](/../milestones)
+
+[You can use numbers for reference-style link definitions][1]
+
+Or leave it empty and use the [link text itself][]
+
+Some text to show that the reference links can follow later.
+
+[arbitrary case-insensitive reference text]: https://www.mozilla.org
+[1]: http://slashdot.org
+[link text itself]: https://www.reddit.com
+```
+>Note: Relative links do not allow referencing project files in a wiki page or wiki page in a project file. The reason for this is that, in GitLab, wiki is always a separate Git repository. For example, [I'm a reference-style link](style) will point the link to wikis/style when the link is inside of a wiki markdown file.
+## Images 
+Examples:
+```
+Here's our logo (hover to see the title text):
+
+Inline-style:
+![alt text](img/markdown_logo.png)
+
+Reference-style:
+![alt text1][logo]
+
+[logo]: img/markdown_logo.png
+```
+Become:
+
+Here's our logo (hover to see the title text):
+
+Inline-style:
+![alt text](img/markdown_logo.png)
+
+Reference-style:
+![alt text1][logo]
+
+[logo]: img/markdown_logo.png
