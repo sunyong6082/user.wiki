@@ -388,11 +388,11 @@ On hover, a link to those IDs becomes visible to make it easier to copy the link
 
 The IDs are generated from the content of the header according to the following rules:
 
- #All text is converted to lowercase.
- ##All non-word text (e.g., punctuation, HTML) is removed.
- #All spaces are converted to hyphens.
- ##Two or more hyphens in a row are converted to one.
- ###If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
+ # All text is converted to lowercase.
+ ## All non-word text (e.g., punctuation, HTML) is removed.
+ # All spaces are converted to hyphens.
+ ## Two or more hyphens in a row are converted to one.
+ ### If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
 
 For example:
 ```
