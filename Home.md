@@ -395,14 +395,14 @@ The IDs are generated from the content of the header according to the following 
 ###If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
 
 For example:
-···
+```
 # This header has spaces in it
 ## This header has a :thumbsup: in it
 # This header has Unicode in it: 한글
 ## This header has spaces in it
 ### This header has spaces in it
 ## This header has 3.5 in it (and parentheses)
-···
+```
 Would generate the following link IDs:
 # This header has spaces in it
 ## This header has a :thumbsup: in it
