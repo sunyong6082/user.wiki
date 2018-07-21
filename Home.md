@@ -105,7 +105,10 @@ Example:
 var s = "JavaScript syntax highlighting";
 alert(s);
 ```
-
+```
+```
+```
+```
 ```python
 def function():
     #indenting works just fine in the fenced code block
