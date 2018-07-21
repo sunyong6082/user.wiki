@@ -187,12 +187,13 @@ If you are new to this, don't be :fearful:. You can easily join the emoji :famil
 Consult the Emoji Cheat Sheet for a list of all supported emoji codes. :thumbsup:
 
 ## Special GitLab References 
-GFM recognizes special references.
-You can easily reference e.g. an issue, a commit, a team member or even the whole team within a project.
-GFM will turn that reference into a link so you can navigate between them easily.
+GFM recognizes special references. 
+You can easily reference e.g. an issue, a commit, a team member or even the whole team within a project. 
+GFM will turn that reference into a link so you can navigate between them easily. 
 GFM will recognize the following:
+
 | input | references |
-|-------|------------|
+| -------- | -------- |
 | @user_name | specific user |
 | @group_name | specific group |
 | @all | entire team |
@@ -210,9 +211,10 @@ GFM will recognize the following:
 | 9ba12248...b19a04f5 | commit range comparison |
 | [README](doc/README) | repository file references |
 | [README](doc/README#L13) | repository file line references |
-GFM also recognizes certain cross-project references:
+GFM also recognizes certain cross-project references: 
+
 | input | references |
-|-------|------------|
+| -------- | -------- |
 | namespace/project#123 | issue |
 | namespace/project!123 | merge request |
 | namespace/project%123 | project milestone |
@@ -223,6 +225,7 @@ GFM also recognizes certain cross-project references:
 | namespace/project~"Some label" | issues with given label |
 ## It also has a shorthand version to reference other projects from the same namespace:
 | input | references |
+| -------- | -------- |
 | project#123 | issue |
 | project!123 | merge request |
 | project%123 | project milestone |
