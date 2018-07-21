@@ -288,13 +288,13 @@ Example:
 This math is inline $`a^2+b^2=c^2`$. 
 ```
 This is on a separate line
-```math
+
+math
 a^2+b^2=c^2
-```
 ```
 
 Becomes: 
-This math is inline $a^2+b^2=c^2$. 
+This math is inline $a^2+b^2=c^2$.  
 This is on a separate line 
 ```
 a^2+b^2=c^2
@@ -303,3 +303,29 @@ Be advised that KaTeX only supports a [subset](https://github.com/Khan/KaTeX/wik
 >Note: This also works for the asciidoctor :stem: latexmath. For details see the [asciidoctor user manual](http://asciidoctor.org/docs/user-manual/#activating-stem-support).
 
 ## Colors 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#colors](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#colors)
+
+It is possible to have color written in HEX, RGB or HSL format rendered with a color indicator.
+Color written inside backticks will be followed by a color "chip".
+```
+Examples:
+`#F00`  
+`#F00A`  
+`#FF0000`  
+`#FF0000AA`  
+`RGB(0,255,0)`  
+`RGB(0%,100%,0%)`  
+`RGBA(0,255,0,0.7)`  
+`HSL(540,70%,50%)`  
+`HSLA(540,70%,50%,0.7)`
+```
+Become:
+`#F00`  
+`#F00A`  
+`#FF0000`  
+`#FF0000AA`  
+`RGB(0,255,0)`  
+`RGB(0%,100%,0%)`  
+`RGBA(0,255,0,0.7)`  
+`HSL(540,70%,50%)`  
+`HSLA(540,70%,50%,0.7)`
