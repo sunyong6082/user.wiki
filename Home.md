@@ -1,6 +1,4 @@
 # Markdown
-# On this page:
-- [GitLab Flavored Markdown (GFM)](##gitLab_flavored_markdown (GFM))
 ## GitLab Flavored Markdown (GFM)
 >**Note:** Not all of the GitLab-specific extensions to Markdown that are described in this document currently work on our documentation website.  
 For the best result, we encourage you to check this document out as rendered by GitLab: [markdown.md](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
@@ -91,6 +89,11 @@ that
 spans  
 multiple lines,  
 you can quote that without having to manually prepend > to every line!
->>>    
+>>>
+## Code and Syntax Highlighting 
+>If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#code-and-syntax-highlighting](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#code-and-syntax-highlighting)
+
+GitLab uses the [Rouge Ruby library](http://rouge.jneen.net/) for syntax highlighting. For a list of supported languages visit the Rouge website.  
+Blocks of code are either fenced by lines with three back-ticks ```, or are indented with four spaces. Only the fenced code blocks support syntax highlighting:    
 
 
