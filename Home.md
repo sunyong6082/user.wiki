@@ -388,11 +388,11 @@ On hover, a link to those IDs becomes visible to make it easier to copy the link
 
 The IDs are generated from the content of the header according to the following rules:
 
-#All text is converted to lowercase.
-##All non-word text (e.g., punctuation, HTML) is removed.
-#All spaces are converted to hyphens.
-##Two or more hyphens in a row are converted to one.
-###If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
+ #All text is converted to lowercase.
+ ##All non-word text (e.g., punctuation, HTML) is removed.
+ #All spaces are converted to hyphens.
+ ##Two or more hyphens in a row are converted to one.
+ ###If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
 
 For example:
 ```
@@ -404,11 +404,11 @@ For example:
 ## This header has 3.5 in it (and parentheses)
 ```
 Would generate the following link IDs:
-# This header has spaces in it
-## This header has a :thumbsup: in it
-# This header has Unicode in it: 한글
-## This header has spaces in it
-### This header has spaces in it
-## This header has 3.5 in it (and parentheses)
+ # This header has spaces in it
+ ## This header has a :thumbsup: in it
+ # This header has Unicode in it: 한글
+ ## This header has spaces in it
+ ### This header has spaces in it
+ ## This header has 3.5 in it (and parentheses)
 
 Note that the Emoji processing happens before the header IDs are generated, so the Emoji is converted to an image which then gets removed from the ID.
