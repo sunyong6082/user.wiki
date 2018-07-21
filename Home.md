@@ -330,6 +330,85 @@ Become:
 `HSL(540,70%,50%)`  
 `HSLA(540,70%,50%,0.7)`
 ### Supported formats: 
-`HEX: `#RGB[A]` or `#RRGGBB[AA]``
-`RGB: `RGB[A](R, G, B[, A])`` 
-`HSL: `HSL[A](H, S, L[, A])`` 
+* HEX: `#RGB[A]` or `#RRGGBB[AA]` 
+* RGB: `RGB[A](R, G, B[, A])` 
+* HSL: `HSL[A](H, S, L[, A])` 
+
+## Mermaid 
+>Introduced in GitLab 10.3.  
+If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#mermaid](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#mermaid)
+
+It is possible to generate diagrams and flowcharts from text using Mermaid.
+In order to generate a diagram or flowchart, you should write your text inside the mermaid block.
+Example:
+```
+```mermaid
+graph TD;
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
+```
+
+Becomes:
+
+```mermaid
+graph TD;
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
+
+For details see the Mermaid official page.
+
+# Standard Markdown 
+## Headers 
+```
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+
+Alternatively, for H1 and H2, an underline-ish style:
+
+Alt-H1
+======
+
+Alt-H2
+------
+```
+## Header IDs and links 
+All Markdown-rendered headers automatically get IDs, except in comments. 
+
+On hover, a link to those IDs becomes visible to make it easier to copy the link to the header to give it to someone else. 
+
+The IDs are generated from the content of the header according to the following rules:
+
+#All text is converted to lowercase.
+##All non-word text (e.g., punctuation, HTML) is removed.
+#All spaces are converted to hyphens.
+##Two or more hyphens in a row are converted to one.
+###If a header with the same ID has already been generated, a unique incrementing number is appended, starting at 1.
+
+For example:
+···
+# This header has spaces in it
+## This header has a :thumbsup: in it
+# This header has Unicode in it: 한글
+## This header has spaces in it
+### This header has spaces in it
+## This header has 3.5 in it (and parentheses)
+···
+Would generate the following link IDs:
+# This header has spaces in it
+## This header has a :thumbsup: in it
+# This header has Unicode in it: 한글
+## This header has spaces in it
+### This header has spaces in it
+## This header has 3.5 in it (and parentheses)
+
+Note that the Emoji processing happens before the header IDs are generated, so the Emoji is converted to an image which then gets removed from the ID.
