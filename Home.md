@@ -695,7 +695,7 @@ You can add footnotes to your text as follows.[^2]
 ```
 Becomes:
   
-You can add footnotes to your text as follows.[^2]
+You can add footnotes to your text as follows.[^1]
 
 ## Superscripts / Subscripts 
 CommonMark and GFM currently do not support the superscript syntax ( x^2 ) that Redcarpet does. You can use the standard HTML syntax for superscripts and subscripts.
@@ -758,4 +758,4 @@ A link starting with a `/` is relative to the wiki root.
 [^2]: This is my awesome footnote.
 
 >Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.*** For support and other enquiries, see ***[getting help](https://about.gitlab.com/getting-help/). 
-Any comments that aren't related to documentation feedback will be ***deleted***. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
+Any comments that aren't related to documentation feedback will be ___ deleted ___. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
