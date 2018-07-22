@@ -668,6 +668,7 @@ Example:
 | cell 3   | cell 4   |
 ```
 Becomes:   
+
 | header 1 | header 2 |
 | -------- | -------- |
 | cell 1   | cell 2   |
@@ -683,7 +684,38 @@ Example:
 | Cell 7       | Cell 8   | Cell 9        | Cell 10      | Cell 11  | Cell 12       |
 ```
 Becomes:  
+
 | Left Aligned | Centered | Right Aligned | Left Aligned | Centered | Right Aligned |
 | :----------- | :------: | ------------: | :----------- | :------: | ------------: |
 | Cell 1       | Cell 2   | Cell 3        | Cell 4       | Cell 5   | Cell 6        |
 | Cell 7       | Cell 8   | Cell 9        | Cell 10      | Cell 11  | Cell 12       |
+
+## Footnotes 
+Example:
+```
+You can add footnotes to your text as follows.[^2]
+[^2]: This is my awesome footnote.
+```
+Becomes:
+
+You can add footnotes to your text as follows.[^2]
+[^2]: This is my awesome footnote.
+
+## Superscripts / Subscripts 
+CommonMark and GFM currently do not support the superscript syntax ( x^2 ) that Redcarpet does. You can use the standard HTML syntax for superscripts and subscripts.
+```
+The formula for water is H<sub>2</sub>O
+while the equation for the theory of relativity is E = mc<sup>2</sup>
+```
+The formula for water is H<sub>2</sub>O
+while the equation for the theory of relativity is E = mc<sup>2</sup>
+
+## Wiki-specific Markdown 
+The following examples show how links inside wikis behave.
+## Wiki - Direct page link 
+A link which just includes the slug for a page will point to that page, at the base level of the wiki.
+This snippet would link to a documentation page at the root of your wiki:
+```
+[Link to Documentation](documentation)
+```
+[Link to Documentation](documentation)
