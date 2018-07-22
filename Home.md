@@ -536,9 +536,9 @@ Become:
 Here's our logo (hover to see the title text):
 
 Inline-style:
-![alt text](user/markdown/markdown_logo.png)
+![alt text](https://github.com/sunyong6082/user/blob/master/markdown/markdown_logo.png)
 
 Reference-style:
 ![alt text1][logo]
 
-[logo]: user/markdown/markdown_logo.png
+[logo]: https://github.com/sunyong6082/user/blob/master/markdown/markdown_logo.png
