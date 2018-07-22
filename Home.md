@@ -583,3 +583,18 @@ Become:
   <dt>Markdown in HTML</dt>
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
+
+## Details and Summary 
+Content can be collapsed using HTML's [<details>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details) and [<summary>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/summary) tags. This is especially useful for collapsing long logs so they take up less screen space.
+
+Click me to collapse/fold.  
+These details will remain hidden until expanded.
+
+<details>
+<summary>Click me to collapse/fold.</summary>
+
+These details _will_ remain **hidden** until expanded.
+
+    PASTE LOGS HERE
+
+</details>
