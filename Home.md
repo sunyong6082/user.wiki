@@ -697,8 +697,9 @@ You can add footnotes to your text as follows.[^2]
 [^2]: This is my awesome footnote.
 ```
 Becomes:
+  
+You can add footnotes to your text as follows.[^2]
 
-You can add footnotes to your text as follows.[^2]    
 [^2]: This is my awesome footnote.
 
 ## Superscripts / Subscripts 
