@@ -1,41 +1,4 @@
 # Markdown
-# On this page:
-- [GitLab Flavored Markdown (GFM)](##gitLab-flavored-markdown-(GFM))
-  - [Newlines](##newlines)
-  - [Multiple underscores in words](##multiple-underscores-in-words)
-  - [URL auto-linking](##url-auto-linking)
-  - [Multiline Blockquote](##multiline-blockquote)
-  - [Code and Syntax Highlighting](##code-and-syntax-highlighting) 
-  - [Inline Diff](##inline-diff)
-  - [Emoji](##emoji)
-  - [Special GitLab References](##special-gitLab-references) 
-  - [Task Lists](##task-lists)
-  - [Videos](##videos)
-  - [Math](##math)
-  - [Colors](##colors) 
-    - [Supported formats:](###supported-formats:)
-  - [Mermaid](##mermaid)
-- [Standard Markdown](##standard-markdown)
-  - [Headers](##headers)
-  - [Header IDs and links](##header-id-and-links)
-  - [Emphasis](##emphasis)
-  - [Lists](##lists)
-  - [Links](##links)
-  - [Images](##images)
-  - [Blockquotes](##blockquotes)
-  - [Inline HTML](##inline-html)
-  - [Details and Summary](##details-and-summary) 
-  - [Horizontal Rule](##horizontal-bule)
-  - [Line Breaks](##line-breaks) 
-  - [Tables](##tables)
-  - [Footnotes](##footnotes)
-  - [Superscripts / Subscripts](##superscripts-/-subscripts) 
-- [Wiki-specific Markdown](#wiki-specific-markdown)
-  - [Wiki - Direct page link](##wiki---direct-page-link) 
-  - [Wiki - Direct file link](##wiki---direct-file-link)
-  - [Wiki - Hierarchical link](##wiki---hierarchical-link)
-  - [Wiki - Root link](##wiki---root-link) 
-- [References](##references)
 ## GitLab Flavored Markdown (GFM)
 >**Note:** Not all of the GitLab-specific extensions to Markdown that are described in this document currently work on our documentation website.  
 For the best result, we encourage you to check this document out as rendered by GitLab: [markdown.md](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
@@ -794,5 +757,5 @@ A link starting with a `/` is relative to the wiki root.
  
 [^1]: This is my awesome footnote.
  
->Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.* For support and other enquiries, see *[getting help](https://about.gitlab.com/getting-help/). 
-Any comments that aren't related to documentation feedback will be *deleted*. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
+>Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.** For support and other enquiries, see **[getting help](https://about.gitlab.com/getting-help/). 
+Any comments that aren't related to documentation feedback will be **deleted**. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
