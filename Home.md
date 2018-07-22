@@ -710,12 +710,54 @@ while the equation for the theory of relativity is E = mc<sup>2</sup>
 The formula for water is H<sub>2</sub>O
 while the equation for the theory of relativity is E = mc<sup>2</sup>
 
-## Wiki-specific Markdown 
+# Wiki-specific Markdown 
 The following examples show how links inside wikis behave.
 ## Wiki - Direct page link 
 A link which just includes the slug for a page will point to that page, at the base level of the wiki.
-This snippet would link to a documentation page at the root of your wiki:
+This snippet would link to a `documentation` page at the root of your wiki:
 ```
 [Link to Documentation](documentation)
 ```
-[Link to Documentation](documentation)
+## Wiki - Direct file link 
+Links with a file extension point to that file, relative to the current page.
+If this snippet was placed on a page at `<your_wiki>/documentation/related`, it would link to `<your_wiki>/documentation/file.md`:
+```
+[Link to File](file.md)
+```
+## Wiki - Hierarchical link 
+A link can be constructed relative to the current wiki page using `./<page>, ../<page>`, etc.
+* If this snippet was placed on a page at `<your_wiki>/documentation/main`, it would link to 
+`<your_wiki>/documentation/related`:
+```
+[Link to Related Page](./related)
+```
+* If this snippet was placed on a page at `<your_wiki>/documentation/related/content`, it would link to `<your_wiki>/documentation/main`:
+```
+[Link to Related Page](../main)
+```
+* If this snippet was placed on a page at `<your_wiki>/documentation/main`, it would link to `<your_wiki>/documentation/related.md`:
+```
+[Link to Related Page](./related.md)
+```
+* If this snippet was placed on a page at `<your_wiki>/documentation/related/content`, it would link to `<your_wiki>/documentation/main.md`:
+```
+[Link to Related Page](../main.md)
+```
+
+## Wiki - Root link 
+A link starting with a `/` is relative to the wiki root.
+* This snippet links to `<wiki_root>/documentation`:
+```
+[Link to Related Page](/documentation)
+```
+* This snippet links to `<wiki_root>/miscellaneous.md`:
+```
+[Link to Related Page](/miscellaneous.md)
+```
+## References 
+* This document leveraged heavily from the [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  
+* The [Markdown Syntax Guide](https://daringfireball.net/projects/markdown/syntax) at Daring Fireball is an excellent resource for a detailed explanation of standard markdown.  
+* [Dillinger.io](http://dillinger.io/) is a handy tool for testing standard markdown.
+
+Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.*** For support and other enquiries, see ***[getting help](https://about.gitlab.com/getting-help/). 
+Any comments that aren't related to documentation feedback will be ***deleted***. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
