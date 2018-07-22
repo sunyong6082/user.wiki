@@ -755,7 +755,7 @@ A link starting with a `/` is relative to the wiki root.
 * The [Markdown Syntax Guide](https://daringfireball.net/projects/markdown/syntax) at Daring Fireball is an excellent resource for a detailed explanation of standard markdown.  
 * [Dillinger.io](http://dillinger.io/) is a handy tool for testing standard markdown.
 
-[^2]: This is my awesome footnote.
+[^1]: This is my awesome footnote.
 
->Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.*** For support and other enquiries, see ***[getting help](https://about.gitlab.com/getting-help/). 
-Any comments that aren't related to documentation feedback will be ___ deleted ___. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
+>Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.** For support and other enquiries, see **[getting help](https://about.gitlab.com/getting-help/). 
+Any comments that aren't related to documentation feedback will be **deleted**. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
