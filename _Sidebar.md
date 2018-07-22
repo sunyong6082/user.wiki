@@ -1,6 +1,6 @@
 # On this page:
 - [Markdown](#markdown)
-- [GitLab Flavored Markdown (GFM)](##gitLab-flavored-markdown-(GFM))
+- [GitLab Flavored Markdown (GFM)](##gitLab-flavored-markdown-(gfm))
   - [Newlines](##newlines)
   - [Multiple underscores in words](##multiple-underscores-in-words)
   - [URL auto-linking](##url-auto-linking)
