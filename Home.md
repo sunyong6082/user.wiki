@@ -341,16 +341,13 @@ If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/
 It is possible to generate diagrams and flowcharts from text using Mermaid.
 In order to generate a diagram or flowchart, you should write your text inside the mermaid block.
 Example:
-```
-```mermaid
-graph TD;
-  A-->B;
-  A-->C;
-  B-->D;
-  C-->D;
-```
-```
-
+    ```mermaid
+    graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D; 
+    ```
 Becomes:
 
 ```mermaid
@@ -630,7 +627,7 @@ ___
 Underscores
 
 ## Line Breaks 
-A good way to learn how line breaks work is to experiment and discover -- hit Enter once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. The "Preview" tab is your friend.  
+A good way to learn how line breaks work is to experiment and discover -- hit  <kbd>Enter</kbd> once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. The "Preview" tab is your friend.  
 Here are some things to try out:
 Examples:  
 ```
@@ -700,8 +697,6 @@ Becomes:
   
 You can add footnotes to your text as follows.[^2]
 
-[^2]: This is my awesome footnote.
-
 ## Superscripts / Subscripts 
 CommonMark and GFM currently do not support the superscript syntax ( x^2 ) that Redcarpet does. You can use the standard HTML syntax for superscripts and subscripts.
 ```
@@ -760,5 +755,7 @@ A link starting with a `/` is relative to the wiki root.
 * The [Markdown Syntax Guide](https://daringfireball.net/projects/markdown/syntax) at Daring Fireball is an excellent resource for a detailed explanation of standard markdown.  
 * [Dillinger.io](http://dillinger.io/) is a handy tool for testing standard markdown.
 
-Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.*** For support and other enquiries, see ***[getting help](https://about.gitlab.com/getting-help/). 
+[^2]: This is my awesome footnote.
+
+>Was this helpful? Do you think that something is unclear? Use the comments area below and leave your feedback.*** For support and other enquiries, see ***[getting help](https://about.gitlab.com/getting-help/). 
 Any comments that aren't related to documentation feedback will be ***deleted***. Read more on how we handle documentation comments [in our handbook](https://about.gitlab.com/handbook/marketing/developer-relations/community-advocacy/#docs-comments). 
