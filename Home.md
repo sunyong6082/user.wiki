@@ -272,11 +272,11 @@ The valid video extensions are .mp4, .m4v, .mov, .webm, and .ogv.
 ```
 Here's a sample video:
 
-![Sample Video](img/markdown_video.mp4)
+![Sample Video](https://docs.gitlab.com/ee/user/img/markdown_video.mp4)
 ```
 Here's a sample video:
 
-![Sample Video](img/markdown_video.mp4)
+![Sample Video](https://docs.gitlab.com/ee/user/img/markdown_video.mp4)
 
 ## Math 
 >If this is not rendered correctly, see [https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math)
@@ -536,9 +536,50 @@ Become:
 Here's our logo (hover to see the title text):
 
 Inline-style:
+
 ![alt text](https://github.com/sunyong6082/user/blob/master/markdown/markdown_logo.png)
 
 Reference-style:
+
 ![alt text1][logo]
 
 [logo]: https://github.com/sunyong6082/user/blob/master/markdown/markdown_logo.png
+
+## Blockquotes 
+Examples:
+```
+> Blockquotes are very handy in email to emulate reply text.
+> This line is part of the same quote.
+
+Quote break.
+
+> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote.
+```
+Become:
+>Blockquotes are very handy in email to emulate reply text. This line is part of the same quote.
+
+Quote break.
+
+>This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can put **Markdown** into a blockquote.
+
+## Inline HTML 
+You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
+See the documentation for HTML::Pipeline's [SanitizationFilter](http://www.rubydoc.info/gems/html-pipeline/1.11.0/HTML/Pipeline/SanitizationFilter#WHITELIST-constant) class for the list of allowed HTML tags and attributes. In addition to the default `SanitizationFilter` whitelist, GitLab allows `span`, `abbr`, `details` and `summary` elements.
+Examples:
+```
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
+```
+Become:
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
