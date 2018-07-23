@@ -1,4 +1,4 @@
-# On this page: 
+## On this page: 
 - [GitLab Flavored Markdown (GFM)](##gitLab-flavored-markdown(gfm)) 
   - [Newlines](##newlines) 
   - [Multiple underscores in words](##multiple-underscores-in-words) 
