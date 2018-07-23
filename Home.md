@@ -186,7 +186,7 @@ You can use it to point out a :bug: or warn about :speak_no_evil: patches. And i
 If you are new to this, don't be :fearful:. You can easily join the emoji :family:. All you need to do is to look up one of the supported codes.
 Consult the Emoji Cheat Sheet for a list of all supported emoji codes. :thumbsup:
 
-## Special GitLab References 
+## Special GitLab References  
 GFM recognizes special references. 
 You can easily reference e.g. an issue, a commit, a team member or even the whole team within a project. 
 GFM will turn that reference into a link so you can navigate between them easily. 
@@ -224,7 +224,9 @@ GFM also recognizes certain cross-project references:
 | group1/subgroup&123 | epic |
 | namespace/project@9ba12248...b19a04f5 | commit range comparison |
 | namespace/project~"Some label" | issues with given label |
-## It also has a shorthand version to reference other projects from the same namespace:
+
+It also has a shorthand version to reference other projects from the same namespace:
+
 | input | references |
 | -------- | -------- |
 | project#123 | issue |
